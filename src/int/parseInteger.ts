@@ -4,5 +4,5 @@
  * @return number | NaN
  */
 export function parseInteger(a: string): number {
-  return parseInt(a, 10)
+  return Number.parseInt(a, 10)
 }
