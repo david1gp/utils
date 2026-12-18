@@ -26,7 +26,8 @@ export function createPseudoRandomSec() {
   return createPseudoRandom(t)
 }
 
-export function createPseudoRandom(seed: number = new Date().getTime()): PseudoRandom {
+export function createPseudoRandom(initialSeed: number = new Date().getTime()): PseudoRandom {
+  let seed = initialSeed
   /**
    * https://stackoverflow.com/questions/521295/seeding-the-random-number-generator-in-javascript
    * https://github.com/bryc/code/blob/master/jshash/PRNGs.md

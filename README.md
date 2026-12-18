@@ -28,21 +28,17 @@ bun add @adaptive-ds/utils
 ## Quick Start
 
 ```typescript
-import {
-  arrCreate,
-  searchParamsToObject,
-  generateReadableId,
-} from "@adaptive-ds/utils";
+import { arrCreate, searchParamsToObject, generateReadableId } from "@adaptive-ds/utils"
 
 // Create arrays with custom logic
-const squares = arrCreate(5, (i) => i * i); // [0, 1, 4, 9, 16]
+const squares = arrCreate(5, (i) => i * i) // [0, 1, 4, 9, 16]
 
 // Parse URL search parameters
-const params = searchParamsToObject("?name=john&age=30");
+const params = searchParamsToObject("?name=john&age=30")
 
 // Generate secure, readable IDs
-const idGenerator = generateReadableId(12);
-const id = idGenerator(); // "abc123def456"
+const idGenerator = generateReadableId(12)
+const id = idGenerator() // "abc123def456"
 ```
 
 ## Categories
